@@ -7,7 +7,7 @@ name = "mini-sql-engine"
 version = "1.1.0"
 description = "A SQL engine written from scratch in Python: tokenizer, recursive-descent parser and executor for SELECT (joins, grouping, aggregates, UNION, CASE) plus INSERT, UPDATE and DELETE over CSV files. No dependencies."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Umer Hashmi" }]
 keywords = ["sql", "parser", "query-engine", "csv", "interpreter"]

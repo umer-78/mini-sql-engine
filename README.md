@@ -31,7 +31,7 @@ No SQLite, no pandas, no parser generator. The tokenizer, the recursive-descent
 parser, the expression evaluator and the execution model are all in
 [`src/minisql/`](src/minisql), in about 1,200 statements of Python.
 
-- **160 tests, 95% coverage**, Python 3.10–3.12
+- **160 tests, 95% coverage**, Python 3.11–3.14
 - Three-valued NULL logic, the way SQL actually defines it
 - Errors point at the character that caused them
 
@@ -256,7 +256,7 @@ The suite is split the way the engine is: `test_tokens.py`, `test_parser.py`,
 which checks the shipped CSVs — no orphaned foreign keys, no cancelled order with
 a shipping date — so the README's figures cannot quietly go stale.
 
-CI runs the tests on 3.10, 3.11 and 3.12, lints with ruff, regenerates the sample
+CI runs the tests on 3.11, 3.12, 3.13 and 3.14, lints with ruff, regenerates the sample
 data and fails if it differs from what is committed.
 
 ## Layout
